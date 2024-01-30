@@ -13,3 +13,4 @@ _**How to get a MAC address.**_ \
 _**What is Wireshark and how to use it.**_ \
 
 _**How to find a protocol in Wireshark.**_ \
+While in Wireshark you are able to either look under the protocol section of the Wireshark capture and scroll through the capture until you find the protocol you were looking for or search up in the search bar on the top of Wireshark whatever protocol you are looking for and it will give you everything that was found using that protocol. 
