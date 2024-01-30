@@ -1,10 +1,13 @@
 ##  **Brief Summery**
- \
-\
+Inside of this lab it had us really look into the ping command and seeing how we can gather both the sender and destinations IP and Mac address through the use of Wireshark. We tested this both with our current default gateway address as well as a random website and in both cases with a successful pin you can look up exactly what mac address the person you pinged has. \
+
 ## **Useful Code**
 ipconfig /all - Shows IP information for all network adapters in use on your current system \
 ping - Test reachability of a network 
-\
+
 ## **Questions**
-**Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?** \
-Inside of this lab the mac address of my computer ended up being 00:50:56:a1:fd:72 and the default Gateway for the router interface would be 00:50:56:a1:7d:73. 
+_**What is a MAC address and what are its components?**_ \
+
+_**How to get a MAC address.**_ \
+_**What is Wireshark and how to use it.**_ \
+_**How to find a protocol in Wireshark.**_ \
