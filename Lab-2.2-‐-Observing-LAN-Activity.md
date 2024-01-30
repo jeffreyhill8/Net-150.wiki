@@ -1,5 +1,5 @@
 ##  **Brief Summery**
-Inside of this lab it had us really look into the ping command and seeing how we can gather both the sender and destinations IP and Mac address through the use of Wireshark. We tested this both with our current default gateway address as well as a random website and in both cases with a successful pin you can look up exactly what mac address the person you pinged has. \
+Inside of this lab it had us really look into the ping command and seeing how we can gather both the sender and destinations IP and Mac address through the use of Wireshark. We tested this both with our current default gateway address as well as a random website and in both cases with a successful pin you can look up exactly what mac address the person you pinged has. 
 
 ## **Useful Code**
 ipconfig /all - Shows IP information for all network adapters in use on your current system \
