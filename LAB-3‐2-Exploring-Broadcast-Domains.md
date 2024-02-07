@@ -1,0 +1,2 @@
+## Brief Summery 
+Inside of this lab we had to ping both the google public DNS server as well as a partners PC and observe what we noticed about the captures, mainly relating to what we can find about the MAC addresses of those we ping. From the observations you are able to see if you are pinging something from within our own workstations LAN network you are able to find the MAC address but if you are pinging outside your LAN network instead you just end up receiving your own default gateways MAC address. 
