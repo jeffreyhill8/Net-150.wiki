@@ -9,7 +9,7 @@ The next main problem I had was with connections after fully setting up the RIP 
 ## Commands Used - 
 Version 2: Once in the RIP configuration you can type in version 2 to change the RIP version type
 
-Subnetting Hosts - 
+## Subnetting Hosts - 
 /32 = 1 host \
 /31 = 2 hosts \
 /30 = 4 hosts \
