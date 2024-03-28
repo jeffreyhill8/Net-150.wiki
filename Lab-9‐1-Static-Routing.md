@@ -3,5 +3,5 @@ Inside this lab we were given a network consisting of three routers that we had 
 ## Troubleshooting / Problems that Occured during lab -
 For the most part this lab was straight forward and I did not run into a large amount of problems but the problems I did occur mainly consisted of silly mistakes when setting up the static addressing. I would say the biggest thing to make sure of when setting up static routing is that the last address you put in the command which is the interface that you are going to be wanting to send the route out of needs to correct. I at first set up all addressing but realized nothing worked due to me messing up on one of those addresses. So I would say just be very careful to put in correct addresses so that everything runs smoothly. 
 ## Commands Used - 
-configure terminal - Enters global configuration mode 
+configure terminal - Enters global configuration mode \
 ip route (network address) (subnet address) (Which interface to send out of) 
