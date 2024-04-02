@@ -7,4 +7,4 @@ The only main thing that I found confusing when doing this lab is after configur
 ## Commands used - 
 **router rip -** Enters rip configuration in CLI \
 **version 2 -** enters version 2 of RIP \
-**network "IP Address" -** adds specific network address into RIP \
+**network "IP Address" -** adds specific network address into RIP 
